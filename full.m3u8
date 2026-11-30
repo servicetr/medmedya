@@ -27,35 +27,20 @@ https://stream41.radyotelekom.com.tr/stream/m3u8/8b17b7bcbe830de12756c5cd0a57484
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/07/EekAUK.png",9. Vizon Türk 
 https://stream41.radyotelekom.com.tr/stream/m3u8/00f62ffb5b5b5bd51d09f15a5b122161/00f62ffb5b5b5bd51d09f15a5b122161.m3u8
 
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/15/E12lPx.png",10. Planet Sinema
+#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/11/30/HyJMbQ.png",10. Sony Sinema
 https://stream41.radyotelekom.com.tr/stream/m3u8/751697b7c98056443d350b06833ec3ff/751697b7c98056443d350b06833ec3ff.m3u8
 
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/07/EelfrZ.png",11. Movie Action
-https://stream41.radyotelekom.com.tr/stream/m3u8/f9dc49b07c4a8e265cf6f01c2a3b1fcf/f9dc49b07c4a8e265cf6f01c2a3b1fcf.m3u8
-
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/07/EelzKL.png",12. Movie Platin
-https://stream41.radyotelekom.com.tr/stream/m3u8/c13bfb242d164dc824d991331e631ec9/c13bfb242d164dc824d991331e631ec9.m3u8
-
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/07/EelDZ8.png",13. Movie Vizyon
-https://stream41.radyotelekom.com.tr/stream/m3u8/72e72408f2a633111a1c3865a34c89a8/72e72408f2a633111a1c3865a34c89a8.m3u8
-
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/07/EelqWT.png",14. Movie Yerli
-https://stream41.radyotelekom.com.tr/stream/m3u8/cd1004892d5615656caa26c756673165/cd1004892d5615656caa26c756673165.m3u8
-
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/15/E128bF.png",15. Planet Türk
+#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/11/30/HyJSu3.png",11. Sony Türk
 https://stream41.radyotelekom.com.tr/stream/m3u8/a7cf8e111ac0899057305e0345d24b34/a7cf8e111ac0899057305e0345d24b34.m3u8
 
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/18/EnJoMb.png",16. FilmBox Yeşilçam
-https://stream41.radyotelekom.com.tr/stream/m3u8/b6660db7f3b6c16517ead46448becbd8/b6660db7f3b6c16517ead46448becbd8.m3u8
+#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/19/HY9hCk.png",16. Nova Yeşiçam 
+https://stream41.radyotelekom.com.tr/stream/m3u8/bb0eceb26454111d957a8d371f58d35f/bb0eceb26454111d957a8d371f58d35f.m3u8
 
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/18/EnJYeD.png",17. FilmBox Premier
-https://stream41.radyotelekom.com.tr/stream/m3u8/07eed83d541b1f0aa13f9cb770c8a259/07eed83d541b1f0aa13f9cb770c8a259.m3u8
-
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/15/E12Bui.png",18. Planet Pembe
+#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/11/30/HyJZvq.png",17. Sony Pembe
 https://stream41.radyotelekom.com.tr/stream/m3u8/45037a8c10daac01f47bdb7ce7c2a592/45037a8c10daac01f47bdb7ce7c2a592.m3u8
 
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/15/E12YMC.png",19. Planet Dizi
-https://stream41.radyotelekom.com.tr/stream/m3u8/dc936f9f8768e3216f65b67e97691f82/dc936f9f8768e3216f65b67e97691f82.m3u8
+#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/11/30/HyJjPn.png",18. FX
+https://saran-live.ercdn.net/fx/index.m3u8
 
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/07/Eelnkk.png",20. Vizon Dizi
 https://stream41.radyotelekom.com.tr/stream/m3u8/729304c994927178ee4308ed62254334/729304c994927178ee4308ed62254334.m3u8
@@ -63,23 +48,23 @@ https://stream41.radyotelekom.com.tr/stream/m3u8/729304c994927178ee4308ed6225433
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/07/Eekhxh.png",21. Vizon Max
 https://stream41.radyotelekom.com.tr/stream/m3u8/85a032c6a44a75085dce8b1ccc08b54b/85a032c6a44a75085dce8b1ccc08b54b.m3u8
 
-#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/08/Eeqg2W.png",22. TRT 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/6B93DU59UCYR4M/4001/index.m3u8
+#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/19/HYt5t1.png",22. Nova TV
+https://zemmedya.online/sine/hls/ten1/index.m3u8
 
-#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://cdn.imagevisit.com/2026/01/27/5.png",23. TRT 1
-https://trt.daioncdn.net/trt-1/master_1440p.m3u8?&sid=8aa3uppo48h8&app=ed3904e8-737b-4a5e-856a-1b0d7a0a94e2&ce=2
-
-#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://cdn.imagevisit.com/2026/01/27/3.png",24. Show TV
+#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://cdn.imagevisit.com/2026/01/27/3.png",23. Show TV
 https://euromediacenter.com/show-tv-6192-6192.m3u8
 
-#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://cdn.imagevisit.com/2026/01/27/1.png",25. Star TV
+#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://cdn.imagevisit.com/2026/01/27/1.png",24. Star TV
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8mm1xaoyct6e&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
 
-#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://cdn.imagevisit.com/2026/01/27/4.png",27. ATV
+#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://cdn.imagevisit.com/2026/01/27/4.png",26. ATV
 https://euromediacenter.com/atv-147-147.m3u8
 
-#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://cdn.imagevisit.com/2026/01/27/10.png",28. Now TV
+#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://cdn.imagevisit.com/2026/01/27/10.png",27. Now TV
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+
+#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://cdn.imagevisit.com/2026/01/27/5.png",28. TRT 1
+https://trt.daioncdn.net/trt-1/master_1440p.m3u8?&sid=8aa3uppo48h8&app=ed3904e8-737b-4a5e-856a-1b0d7a0a94e2&ce=2
 
 #EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/07/30/Eg10Yq.png",29. Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8
@@ -138,11 +123,8 @@ https://worldturktv.radyotelekom.com.tr:3971/live/worldturktvstreamlive.m3u8
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/07/EelJQ2.png",60. Vizon Show 
 https://stream41.radyotelekom.com.tr/stream/m3u8/e452d8d09e77a161c3c8a9865708e2f3/e452d8d09e77a161c3c8a9865708e2f3.m3u8
 
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/15/E12b3G.png",61. Planet Mutfak
+#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/11/30/HyJW37.png",61. Sony Mutfak
 https://stream41.radyotelekom.com.tr/stream/m3u8/d43a725316d69f892f8612b9da7e4b2f/d43a725316d69f892f8612b9da7e4b2f.m3u8
-
-#EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/10/29/HCYGI7.png",62. Taşeli TV
-https://stream41.radyotelekom.com.tr/stream/m3u8/45a05afc42463676d29b993189f8f323/45a05afc42463676d29b993189f8f323.m3u8
 
 #EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/07/Ee3wVc.png",68. Vizon Haber
 https://live.euromediacenter.com/istanbultvgrup/tracks-v1a1/mono.m3u8
@@ -164,12 +146,6 @@ https://ciner.daioncdn.net/haberturktv/haberturktv_1080p.m3u8?sid=8mm28dr8lng4&a
 
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/08/EeqBkh.png",74. Kanal Plus
 https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/playlist.m3u8
-
-#EXTINF:-1 group-title="Spor" tvg-logo="https://resmim.net/cdn/2026/04/29/CbwlRC.png",75. Tele 5
-https://stream41.radyotelekom.com.tr/stream/m3u8/a4069d94cd01efa7837421979d637344/a4069d94cd01efa7837421979d637344.m3u8
-
-#EXTINF:-1 group-title="Eğlence" tvg-logo="https://resmim.net/cdn/2026/08/07/Ee3d4n.png",76. TV 100
-https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
 
 #EXTINF:-1 group-title="Spor" tvg-logo="https://resmim.net/cdn/2026/08/25/EtUs4i.png",77. Vizon Spor
 https://stream41.radyotelekom.com.tr/stream/m3u8/890fc689b80dfd6e845610d3f556eea0/890fc689b80dfd6e845610d3f556eea0.m3u8
@@ -213,6 +189,31 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ZEEDV4QP6HVZU3YXP49H3ECB
 #EXTINF:-1 group-title="Spor" tvg-logo="https://resmim.net/cdn/2026/04/20/Cg2lXI.png",93. Trace Sports
 https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
 
+#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/17/HK6Dn8.png",100. Ent Channel
+https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/17/HK6KoW.png",101. Ent Movies
+https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/17/HK6QOD.png",103. Ent Extreme
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/17/HK6uHb.png",104. Ent Drama
+https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/17/HK6jhk.png",105. Ent Family
+https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+ 
+
+#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/17/HK6aOi.png",106. Ent Komedi
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/17/HK6A96.webp",107. Ent Classic
+https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/17/HK6cqC.png",108. Ent Life
+https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
+
 #EXTINF:-1 group-title="Yaşam & Müzik" tvg-logo="https://resmim.net/cdn/2026/11/10/H33HV6.png",115. Max TV
 https://stream41.radyotelekom.com.tr/stream/m3u8/2f6c6f3f20507659b552f18eb8bf6776/2f6c6f3f20507659b552f18eb8bf6776.m3u8
 
@@ -240,7 +241,7 @@ http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 #EXTINF:-1 group-title="Eğlence" tvg-logo="https://resmim.net/cdn/2026/08/13/E0APBK.png",123. Show Max
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
 
-#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/17/HKV3mj.png",124. Meltem TV 
+#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/17/HKV3mj.png",127. Meltem TV 
 https://vhxyrsly.rocketcdn.com/meltemtv/chunklist.m3u8
 
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/08/EezdCy.png",130. Vizon Wild
@@ -267,19 +268,22 @@ https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/chunklist_w733566454.m3u8
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/22/E4Aqzc.png",144. Travel 4K
 https://streams2.sofast.tv/umaxx/v1/01977dd01f661ebd47042b72b0c07c/01977dd12cc51ebd416a3eb5c6c77f/4k_travel_tv_2500k.m3u8
 
-#EXTINF:-1 group-title="Eğlence" tvg-logo="https://resmim.net/cdn/2026/10/20/HNPvpi.png",151. KRT TV
+#EXTINF:-1 group-title="Eğlence" tvg-logo="https://resmim.net/cdn/2026/08/07/Ee3d4n.png",151. TV 100
+https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
+
+#EXTINF:-1 group-title="Eğlence" tvg-logo="https://resmim.net/cdn/2026/10/20/HNPvpi.png",152. KRT TV
 http://176.65.153.3:8042/play/a03u/index.m3u8
 
-#EXTINF:-1 group-title="Diğer" tvg-logo="https://resmim.net/cdn/2026/10/20/HNnZ1G.png",152. Koza TV
+#EXTINF:-1 group-title="Diğer" tvg-logo="https://resmim.net/cdn/2026/10/20/HNnZ1G.png",153. Koza TV
 http://176.65.153.35:6003/play/a019/index.m3u8
 
-#EXTINF:-1 group-title="Diğer" tvg-logo="https://resmim.net/cdn/2026/10/20/HNneFy.png",153. Halk TV
+#EXTINF:-1 group-title="Diğer" tvg-logo="https://resmim.net/cdn/2026/10/20/HNneFy.png",154. Halk TV
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
 
-#EXTINF:-1 group-title="Diğer" tvg-logo="https://resmim.net/cdn/2026/10/27/HwK4IL.png",154. CNBC-e
+#EXTINF:-1 group-title="Diğer" tvg-logo="https://resmim.net/cdn/2026/10/27/HwK4IL.png",155. CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 
-#EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/07/Ee3R1C.png",155. Telenews
+#EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/07/Ee3R1C.png",156. Telenews
 https://cdn4.yayin.com.tr/telenews/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Çocuk" tvg-logo="https://resmim.net/cdn/2026/10/14/HWqMRM.png",170. Vizon Çocuk
@@ -287,6 +291,9 @@ https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/cizgi-film-tv/playlist/
 
 #EXTINF:-1 group-title="Çocuk" tvg-logo="https://resmim.net/cdn/2026/08/15/E12oFT.png",171. Planet Çocuk
 https://stream41.radyotelekom.com.tr/stream/m3u8/7d4b7b39624d861060d7d52a773b4bee/7d4b7b39624d861060d7d52a773b4bee.m3u8
+
+#EXTINF:-1 group-title="Çocuk & Yaşam" tvg-logo="https://resmim.net/i/HyAGaj",173. X Kids TV
+https://stream41.radyotelekom.com.tr/stream/m3u8/cc88aee8c99596a0049a9e926898a746/cc88aee8c99596a0049a9e926898a746.m3u8
 
 #EXTINF:-1 group-title="Çocuk" tvg-logo="https://resmim.net/cdn/2026/07/30/Eg5hTM.png",178. Carton Network
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/DEZWG4KWUAEXFK/6846/index.m3u8
@@ -321,17 +328,11 @@ https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/chunks.m
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/26/ExekuI.png",199. İşviçre TV
 https://i41.ozelip.com:3269/hybrid/play.m3u8
 
-#EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/04/13/CknyXn.png",200. Trakya Türk
-https://live.euromediacenter.com/trakyaturk/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 group-title="Eğlence" tvg-logo="https://resmim.net/cdn/2026/03/31/CjXf3F.png",201. GRT TV
 https://live.artidijitalmedya.com/artidijital_grt/grt/chunks.m3u8
 
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/16/E5RY1M.png",202. Life TV
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/chunks.m3u8
-
-#EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/08/EeqQLb.png",203. Art World TV
-https://live.artidijitalmedya.com/artidijital_artworld/artworld/chunks.m3u8
 
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/08/EequY6.png",204. Muğla Türk
 https://edge2.taksimbilisim.com/muglaturk/bant1/chunks.m3u8
@@ -344,9 +345,6 @@ https://yayin.rizeturk.com:3777/hybrid/play.m3u8
 
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/16/E5RHY1.png",208. MK Türk
 https://live.euromediacenter.com/mkturk/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="Eğlence" tvg-logo="https://resmim.net/cdn/2026/10/31/HE5diL.png",209. Mihrap TV
-https://yayin30.haber100.com/live/mihraptv/chunklist.m3u8
 
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://r.resimlink.com/kj3LxgTUhCte.png",210. On Medya
 https://yayin11.sunucuodasi.com/hls/mtv/live.m3u8
@@ -396,20 +394,11 @@ https://edge1.taksimbilisim.com/tv1/bant1/chunks.m3u8
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/07/25/EENzw6.png",226. TV 3
 https://live.artidijitalmedya.com/artidijital_tv3/tv3/chunks.m3u8
 
-#EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/07/25/EENxYK.png",227. TV 5
-https://cdn509.canlitvizle.tv/tv5.m3u8?tkn=0yxRTQp4db0DL755FKBfDQ&tms=1795269471&hst=blog.canlitvizle.tv&ip=78.173.6.24&utkn=71e6aa111b83ec01c0f5e49f99247922&ch=tv5
-
-#EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/07/25/EENhc7.png",228. TV 38
-https://yayin1.canlitv.fun/canlitv/tv38.stream/chunklist_w501115431.m3u8
-
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/07/25/EENLLR.png",229. TV 41
 https://live.artidijitalmedya.com/artidijital_tv41/tv41/chunks.m3u8
 
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/07/25/EENG6y.png",230. TV 42
 https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb_output_0.m3u8?session=fnYdyNSUEXLQv5aQbLuQ4p
-
-#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/08/EezAN3.png",231. HRT TV
-http://xbyte.alwaysdata.net/vavo.php?ID=2826493312
 
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/07/25/EENavD.png",232. TV 52
 https://edge1.taksimbilisim.com/tv52/bant1/chunks.m3u8
@@ -422,9 +411,6 @@ https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/chunks.m3u8
 
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/07/25/EEwCP6.png",235. Kanal 12
 https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/chunks.m3u8
-
-#EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/07/25/EEw2Ui.png",236. Kanal 13
-https://cdn4.yayin.com.tr/kanal13/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/07/25/EEChyT.png",237. Kanal 14
 https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/chunks.m3u8
@@ -450,9 +436,6 @@ https://edge2.taksimbilisim.com/kanal33/bant1/chunks.m3u8
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/07/25/EE3gIb.png",244. Kanal 34
 https://live.euromediacenter.com/kanal34/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/10/20/HN6HxG.png",245. Kanal 38
-https://yayin1.canlitv.fun/canlitv/kanal38.stream/chunklist_w1952813603.m3u8
-
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://r.resimlink.com/6tC23.png",247. Kanal 53 
 https://kanal53.ozelip.com:3448/hybrid/play.m3u8
 
@@ -461,6 +444,9 @@ https://cdn1-haber61tv.yayin.com.tr/haber61tv/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Yerel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/10/29/HCHZMQ.png",251. Kent TV
 https://edge2.taksimbilisim.com/bodrumkenttv/bant1/chunks.m3u8
+
+#EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/10/29/HCYGI7.png",262. Taşeli TV
+https://stream41.radyotelekom.com.tr/stream/m3u8/45a05afc42463676d29b993189f8f323/45a05afc42463676d29b993189f8f323.m3u8
 
 #EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/17/HKtbXj.png",291. BRT 1 
 https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8
@@ -483,7 +469,7 @@ https://cdn-4turkpop.yayin.com.tr/4turkpop/4turkpop/playlist.m3u8
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/11/EJ3jsZ.png",304. Televole TV
 https://host.onlineradyotv.net:8081/televolemagazin/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/17/E59KOc.png",355. Slow Karadeniz TV
+#EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/17/E59KOc.png",305. Slow Karadeniz TV
 https://yayin.slowkaradeniztv.com:3390/hybrid/play.m3u8
 
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/17/E5nLEn.png",307. NR 1
@@ -494,6 +480,9 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e18
 
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/17/E5nn9D.png",309. NR 1 Aşk
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e18f9c54e6.smil/chunklist_b400000.m3u8
+
+#EXTINF:-1 group-title="Müzik & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/17/HKV3mj.png",311. XM TV
+https://stream41.radyotelekom.com.tr/stream/m3u8/4bb354da00432d09c270d8e1f2ad2c7d/4bb354da00432d09c270d8e1f2ad2c7d.m3u8
 
 #EXTINF:-1 group-title="Müzik & Yaşam" tvg-logo="https://resmim.net/cdn/2026/10/27/HwKMOK.png",312. KN Music
 https://stream41.radyotelekom.com.tr/stream/m3u8/3ba6b1f5cad23983f365d10bfee6976f/3ba6b1f5cad23983f365d10bfee6976f.m3u8
@@ -519,6 +508,15 @@ https://webtvstream.bhtelecom.ba/hls7/filmbox_stars_1200.m3u8
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/07/EAlDpH.png",334. FilmBox Hits
 https://webtvstream.bhtelecom.ba/hls7/filmbox_premium_1200.m3u8
 
+#EXTINF:-1 group-title="Ulusalararası & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/30/HyA9iR.png",335. BeX TV
+https://stream41.radyotelekom.com.tr/stream/m3u8/eaa3bbe168efdb3606ac59f2df472317/eaa3bbe168efdb3606ac59f2df472317.m3u8
+
+#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/08/EIMgzi.png",337. Sony Channel
+http://138.121.15.230:9002/SONY/index.m3u8
+
+#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/08/EIMHI2.png",338. Sony Cine
+https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
+
 #EXTINF:-1 group-title="Yabancı" tvg-logo="https://r.resimlink.com/oCm24hIejP.png",345. FX Movies
 https://fxtvhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="Yabancı" tvg-logo="https://resmim.net/cdn/2026/08/17/ERSUL8.png",346. BBC Series
@@ -527,44 +525,22 @@ https://amg00793-amg00793c41-rakuten-it-5445.playouts.now.amagi.tv/1080p/index.m
 #EXTINF:-1 group-title="Yabancı" tvg-logo="https://resmim.net/cdn/2026/08/17/ERZTLL.png",347. İnto Crime
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist1080p.m3u8
 
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/08/EIMgzi.png",505. Sony Channel
-http://138.121.15.230:9002/SONY/index.m3u8
-
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/08/EIMlKk.png",506. Sony Movies
-http://45.162.64.114/SONY_MOVIES/index.m3u8
-
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/08/EIMHI2.png",507. Sony Cine
-https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
-
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/08/EIMCX6.png",508. Sony Action
-https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/400a6f04-a0b4-4b93-95a1-71cdec6896f9/0.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.imagevisit.com/2026/01/26/tv-platformlari-200-x-200-piksel-7.png",570. Persina Türkiye
+#EXTINF:-1 tvg-logo="https://cdn.imagevisit.com/2026/01/26/tv-platformlari-200-x-200-piksel-7.png",348. Persina Türkiye
 https://turkhls.persiana.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.imagevisit.com/2026/01/26/tv-platformlari-200-x-200-piksel-6.png",571. Persina Cinama
+#EXTINF:-1 tvg-logo="https://cdn.imagevisit.com/2026/01/26/tv-platformlari-200-x-200-piksel-6.png",349. Persina Cinama
 https://cinehls.persiana.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.imagevisit.com/2026/01/26/tv-platformlari-200-x-200-piksel-8.png",572. Persina Family
+#EXTINF:-1 tvg-logo="https://cdn.imagevisit.com/2026/01/26/tv-platformlari-200-x-200-piksel-8.png",350. Persina Family
 https://familyhls.persiana.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.imagevisit.com/2026/01/26/tv-platformlari-200-x-200-piksel-9.png",573. Persina Science
-https://scihls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/30/HyL0rn.png",380. BTV
+https://btvxeber.com/hls/live/main_stream.m3u8?cookieCheck=1
 
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/04/17/C3O0w3.png",901. Test
 https://stream41.radyotelekom.com.tr/stream/m3u8/a4069d94cd01efa7837421979d637344/a4069d94cd01efa7837421979d637344.m3u8
 
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/04/17/C3O0w3.png",902. Test 2
 https://stream41.radyotelekom.com.tr/stream/m3u8/4e92186eefd8735b6febb4c5776e1181/4e92186eefd8735b6febb4c5776e1181.m3u8
-
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/04/17/C3O0w3.png",903. Test 3
-https://webtv.muntvpremium.workers.dev/api.php?a=s&t=3s7zFv91O9hK_YJe_PdJ7B61jp0L3nG0mQGyJwm8JzbEv8JAHzH_jdVqJRNO4JfaIgEi-88zrMG7XoG1TCasJGOloAGOqHr0CPi__ScTxWS0UlSi2fAHS_-Dt_jf8RY9LNDsDGCIW9tD880Tigebr6Zf523gakScx2o
-
-#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/19/HYt5t1.png",905. Nova TV
-https://zemmedya.online/sine/hls/ten1/index.m3u8
-
-#EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/19/HY9hCk.png",906. Nova Yeşiçam 
-https://stream41.radyotelekom.com.tr/stream/m3u8/37745e92676bc4120baec673da80d585/37745e92676bc4120baec673da80d585.m3u8
-
 
 
