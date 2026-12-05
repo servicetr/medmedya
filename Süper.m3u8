@@ -497,6 +497,9 @@ https://familyhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/11/30/HyL0rn.png",380. BTV
 https://btvxeber.com/hls/live/main_stream.m3u8?cookieCheck=1
 
+#EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/12/05/H5yv8y.png",381. BaküTV
+https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/04/17/C3O0w3.png",901. Test
 https://stream41.radyotelekom.com.tr/stream/m3u8/a4069d94cd01efa7837421979d637344/a4069d94cd01efa7837421979d637344.m3u8
 
