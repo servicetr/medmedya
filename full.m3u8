@@ -324,6 +324,9 @@ https://toonixhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="Çocuk" tvg-logo="https://resmim.net/cdn/2026/12/05/H50EOi.png",184. Nick TV
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 
+#EXTINF:-1 group-title="Çocuk" tvg-logo="https://resmim.net/cdn/2026/12/05/H50KIW.png",185. Nick Online
+https://x1colegal.com/hls/0/stream.m3u8
+
 #EXTINF:-1 group-title="Yabancı" tvg-logo="https://r.resimlink.com/CAuSTl.png",195. Az TV
 https://operativmm.az/tvs/az/stream9/stream.m3u8
 
