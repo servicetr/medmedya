@@ -484,7 +484,7 @@ https://webtvstream.bhtelecom.ba/hls7/filmbox_premium_1200.m3u8
 https://stream41.radyotelekom.com.tr/stream/m3u8/eaa3bbe168efdb3606ac59f2df472317/eaa3bbe168efdb3606ac59f2df472317.m3u8
 
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/08/EIMgzi.png",337. Sony Channel
-http://138.121.15.230:9002/SONY/index.m3u8
+https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
 
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/08/EIMHI2.png",338. Sony Cine
 https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
