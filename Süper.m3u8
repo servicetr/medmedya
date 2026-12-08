@@ -238,7 +238,7 @@ https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
 http://176.65.153.3:8042/play/a03u/index.m3u8
 
 #EXTINF:-1 group-title="Diğer" tvg-logo="https://resmim.net/cdn/2026/10/20/HNnZ1G.png",153. Koza TV
-http://176.65.153.35:6003/play/a019/index.m3u8
+https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/playlist.m3u8
 
 #EXTINF:-1 group-title="Diğer" tvg-logo="https://resmim.net/cdn/2026/10/20/HNneFy.png",154. Halk TV
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
