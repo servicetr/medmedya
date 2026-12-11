@@ -283,7 +283,7 @@ https://streams2.sofast.tv/umaxx/v1/01977dd01f661ebd47042b72b0c07c/01977dd12cc51
 https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
 
 #EXTINF:-1 group-title="Eğlence" tvg-logo="https://resmim.net/cdn/2026/10/20/HNPvpi.png",152. KRT TV
-http://176.65.153.3:8042/play/a03u/index.m3u8
+http://exchange.cdnrdn.com:9090/TR/krthd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
 
 #EXTINF:-1 group-title="Diğer" tvg-logo="https://resmim.net/cdn/2026/10/20/HNnZ1G.png",153. Koza TV
 https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/playlist.m3u8
