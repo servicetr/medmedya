@@ -7,7 +7,7 @@ https://stream41.radyotelekom.com.tr/stream/m3u8/7b8999214559971bc7f6088f559e10a
 https://stream41.radyotelekom.com.tr/stream/m3u8/416e1d1904313977082cf94093468702/416e1d1904313977082cf94093468702.m3u8
 
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/07/Eek4RC.png",3. Vizon Prime
-https://stream41.radyotelekom.com.tr/stream/m3u8/fff3ab90cc8d6a7f584a06f7996a2bac/fff3ab90cc8d6a7f584a06f7996a2bac.m3u8
+https://stream41.radyotelekom.com.tr/stream/m3u8/30a5c030b5cb9bde9f7a6a35c521d6d6/30a5c030b5cb9bde9f7a6a35c521d6d6.m3u8
 
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/07/EelGai.png",4. Vizon Aksiyon
 https://stream41.radyotelekom.com.tr/stream/m3u8/287be214e3139c1031ee78c6224db660/287be214e3139c1031ee78c6224db660.m3u8
@@ -128,6 +128,9 @@ https://stream41.radyotelekom.com.tr/stream/m3u8/d43a725316d69f892f8612b9da7e4b2
 
 #EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://resmim.net/cdn/2026/12/05/H5sW2k.png",62. Food Network 
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index__1.m3u8
+
+#EXTINF:-1 group-title="Müzik & Yaşam" tvg-logo="https://resmim.net/cdn/2026/10/27/HwKMOK.png",67. KN Music
+https://stream41.radyotelekom.com.tr/stream/m3u8/a5034dc2838ca4b8931b08ddcd154ad0/a5034dc2838ca4b8931b08ddcd154ad0.m3u8
 
 #EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/07/Ee3wVc.png",68. Vizon Haber
 https://live.euromediacenter.com/istanbultvgrup/tracks-v1a1/mono.m3u8
@@ -506,9 +509,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e18
 
 #EXTINF:-1 group-title="Müzik & Yaşam" tvg-logo="https://resmim.net/cdn/2026/12/01/H03CX3.png",311. XM TV
 https://stream41.radyotelekom.com.tr/stream/m3u8/4bb354da00432d09c270d8e1f2ad2c7d/4bb354da00432d09c270d8e1f2ad2c7d.m3u8
-
-#EXTINF:-1 group-title="Müzik & Yaşam" tvg-logo="https://resmim.net/cdn/2026/10/27/HwKMOK.png",312. KN Music
-https://stream41.radyotelekom.com.tr/stream/m3u8/3ba6b1f5cad23983f365d10bfee6976f/3ba6b1f5cad23983f365d10bfee6976f.m3u8
 
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://r.resimlink.com/ZvfJCgRdzL8.png",313. Fashion One
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2ee690051.smil/chunklist_b400000.m3u8
