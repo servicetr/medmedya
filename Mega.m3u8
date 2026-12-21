@@ -282,9 +282,6 @@ https://stream41.radyotelekom.com.tr/stream/m3u8/a26a26ad01b950327f4d37ffe09c29e
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://naturetimetv.com/wp-content/uploads/2023/09/NatureTime_Primary-Logo.png",136. Nature Time
 https://amg00090-blueantmedia-naturetime-samsungfr-yakbf.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungfr/playlist.m3u8
 
-#EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/12/05/H1UXdn.png",137. SCİFİ World 
-https://sofast-yupptv.vgcdn.net/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/a985e052-6868-4365-ac45-52afe9008b25/050f2c8b5ed807fee38b0802299f2ec2/2.m3u8
-
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/09/08/EAQ6Fb.png",140. TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master_1080.m3u8
 
@@ -301,7 +298,7 @@ https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/chunklist_w733566454.m3u8
 https://streams2.sofast.tv/umaxx/v1/01977dd01f661ebd47042b72b0c07c/01977dd12cc51ebd416a3eb5c6c77f/4k_travel_tv_2500k.m3u8
 
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/12/12/H4mr9Z.png",145. History HD
-https://ec03-pop1-hlc.tv360.vn/bpk-token/4343wojt2c4tseryts56p6n3hhtptozz/bpk-tv/191/output/191-audio_214835_und_iv_1=214800-video_iv_1=1882000.m3u8
+https://stream41.radyotelekom.com.tr/stream/m3u8/0694cd41343d929998693f495672c7a0/0694cd41343d929998693f495672c7a0.m3u8
 
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/12/19/HOropx.png",145. History 2
 https://cdn-6.nxplay.com.br/HISTORY_2/tracks-v1a1/mono.ts.m3u8
