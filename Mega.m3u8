@@ -118,7 +118,7 @@ https://stream41.radyotelekom.com.tr/stream/m3u8/fd714ea08cda5f90db75f0c52124e43
 https://stream41.radyotelekom.com.tr/stream/m3u8/7e42bb9e048c1417fb9078eaf624d688/7e42bb9e048c1417fb9078eaf624d688.m3u8
 
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/22/E4rMe3.png",48. Teleon 
-https://cdn-teleonchannels.yayin.com.tr/teleonchannels/teleonchannels/chunklist_w2028408927.m3u8
+https://teleonchannels.cdn-yayin.tr/teleonchannels/kaynak-fmp4.m3u8?anahtar=ki7if1pc61wfjj7e7v7tfgze717
 
 #EXTINF:-1 group-title="Eğlence & Yaşam" tvg-logo="https://resmim.net/cdn/2026/12/12/H4W3li.png",49. Nex TV
 https://stream41.radyotelekom.com.tr/stream/m3u8/051b53514598c2e95b5c131ae909828d/051b53514598c2e95b5c131ae909828d.m3u8
