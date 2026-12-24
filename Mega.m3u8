@@ -163,7 +163,7 @@ https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
 
 #EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/08/EeqkWT.png",72. TGRT Haber
-https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber_1080p.m3u8
+https://canli.tgrthaber.com/tgrt.m3u8
 
 #EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/07/31/E8IFnC.png",73. Haber Türk
 https://ciner.daioncdn.net/haberturktv/haberturktv_1080p.m3u8?sid=8mm28dr8lng4&app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=3
