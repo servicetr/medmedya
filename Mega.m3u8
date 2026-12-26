@@ -201,7 +201,19 @@ https://trt.daioncdn.net/trtspor/master_1080p.m3u8?platform=trtspor&sid=849huotr
 #EXTINF:-1 group-title="Spor & Spor"" tvg-logo="https://cdn.imagevisit.com/2026/01/27/tv-platformlari-200-x-200-piksel-kopyasi-2.png",87. A Spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_720p.m3u8
 
-#EXTINF:-1 group-title=""Spor & Spor" tvg-logo="https://resmim.net/cdn/2026/04/20/Cg2lXI.png",93. Trace Sports
+#EXTINF:-1 group-title="Spor" tvg-logo="https://cdn.imagevisit.com/2026/01/27/tv-platformlari-200-x-200-piksel-kopyasi-4.png",88. Sıfır Spor
+https://cdn.filbox.com.tr/api/stream/r?u=aHR0cDovL2V4Y2hhbmdlLmNkbnJkbi5jb206OTA5MC9UUi9zaWZpcnR2aGQtdHIvaW5kZXgubTN1OD90b2tlbj1maWxib3hfb3p0bnZxbWZLODNLUyN0PTA&e=1798308000000&s=SFt86riXNxl2T9TTqF54yVv4Jg27jmHcAYu7iyYUtA8
+
+#EXTINF:-1 group-title="Spor" tvg-logo="https://r.resimlink.com/AgTQw.png",89. Arena Sport 5
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ZCWA3M6DRQWUREFLWC5GYEPK/7267/index.m3u8
+
+#EXTINF:-1 group-title="Spor" tvg-logo="https://r.resimlink.com/xuye7XqiS3N.png",86. Arena Sport 6
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ZCWA3M6DRQWUREFLWC5GYEPK/7268/index.m3u8
+
+#EXTINF:-1 group-title=""Spor & Spor" tvg-logo="https://resmim.net/cdn/2026/12/05/H5yFNc.png",96. Fox Sports
+https://stream41.radyotelekom.com.tr/stream/m3u8/c8b741b018298a070ea2c646c671a3eb/c8b741b018298a070ea2c646c671a3eb.m3u8
+
+#EXTINF:-1 group-title=""Spor & Spor" tvg-logo="https://resmim.net/cdn/2026/04/20/Cg2lXI.png",97. Trace Sports
 https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 group-title="Spor & Spor" tvg-logo="https://resmim.net/cdn/2026/12/05/H5KdPK.png",99. Fight TV 
