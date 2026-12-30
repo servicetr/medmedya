@@ -64,16 +64,16 @@ https://stream41.radyotelekom.com.tr/stream/m3u8/85a032c6a44a75085dce8b1ccc08b54
 https://stream41.radyotelekom.com.tr/stream/m3u8/6f1489db98b102e87081dc147f7b17c0/6f1489db98b102e87081dc147f7b17c0.m3u8
 
 #EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://cdn.imagevisit.com/2026/01/27/3.png",23. Show TV
-https://stream41.radyotelekom.com.tr/stream/m3u8/255db3f7b775b82902e12ad283221117/255db3f7b775b82902e12ad283221117.m3u8
+https://ciner.daioncdn.net/showtv/showtv_1080p.m3u8?ex=1664766175&st=RBzhSuGauna0OGld-DJUVA&tv=1&sid=88iye2ldl2ew&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558&ce=3
 
 #EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://cdn.imagevisit.com/2026/01/27/1.png",24. Star TV
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8mm1xaoyct6e&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
 
 #EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://cdn.imagevisit.com/2026/01/27/4.png",26. ATV
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+http://176.65.153.66:6001/play/a01r/index.m3u8
 
 #EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://cdn.imagevisit.com/2026/01/27/10.png",27. Now TV
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+http://176.65.153.35:6002/play/a016/index.
 
 #EXTINF:-1 group-title="Ulusal & Yaşam" tvg-logo="https://cdn.imagevisit.com/2026/01/27/5.png",28. TRT 1
 https://trt.daioncdn.net/trt-1/master_1440p.m3u8?&sid=8aa3uppo48h8&app=ed3904e8-737b-4a5e-856a-1b0d7a0a94e2&ce=2
