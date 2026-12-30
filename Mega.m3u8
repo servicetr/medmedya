@@ -151,7 +151,7 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 https://stream41.radyotelekom.com.tr/stream/m3u8/a5034dc2838ca4b8931b08ddcd154ad0/a5034dc2838ca4b8931b08ddcd154ad0.m3u8
 
 #EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/07/Ee3wVc.png",68. Vizon Haber
-https://live.euromediacenter.com/istanbultvgrup/tracks-v1a1/mono.m3u8
+https://live.euromediacenter.com/istanbultvgrup/kaynak-fmp4.m3u8
 
 #EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/12/01/Hy2L2R.png",69. NTV
 https://dogus.daioncdn.net/ntv/ntv_1080p.m3u8
@@ -210,10 +210,10 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ZCWA3M6DRQWUREFLWC5GYEPK
 #EXTINF:-1 group-title="Spor" tvg-logo="https://r.resimlink.com/xuye7XqiS3N.png",90. Arena Sport 6
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ZCWA3M6DRQWUREFLWC5GYEPK/7268/index.m3u8
 
-#EXTINF:-1 group-title=""Spor & Spor" tvg-logo="https://resmim.net/cdn/2026/12/05/H5yFNc.png",96. Fox Sports
+#EXTINF:-1 group-title=""Spor & Spor" tvg-logo="https://resmim.net/cdn/2026/12/05/H5yFNc.png",95. Fox Sports
 https://stream41.radyotelekom.com.tr/stream/m3u8/c8b741b018298a070ea2c646c671a3eb/c8b741b018298a070ea2c646c671a3eb.m3u8
 
-#EXTINF:-1 group-title=""Spor & Spor" tvg-logo="https://resmim.net/cdn/2026/04/20/Cg2lXI.png",97. Trace Sports
+#EXTINF:-1 group-title=""Spor & Spor" tvg-logo="https://resmim.net/cdn/2026/04/20/Cg2lXI.png",96. Trace Sports
 https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 group-title="Spor & Spor" tvg-logo="https://resmim.net/cdn/2026/12/05/H5KdPK.png",99. Fight TV 
