@@ -306,25 +306,28 @@ https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/chunklist_w733566454.m3u8
 #EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/22/E4Aqzc.png",147. Travel 4K
 https://streams2.sofast.tv/umaxx/v1/01977dd01f661ebd47042b72b0c07c/01977dd12cc51ebd416a3eb5c6c77f/4k_travel_tv_2500k.m3u8
 
-#EXTINF:-1 group-title="Yaşam & Yabancı" tvg-logo="https://resmim.net/cdn/2026/12/05/H5RNT7.png",150. MyZen TV
+#EXTINF:-1 group-title="Belgesel & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/22/E4Aqzc.png",153. Nautical Channel 
+https://sofast-yupptv.vgcdn.net/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/f2e7e4ed-1b9c-4404-9fc6-41d0d13880b7/b39c197d5232b27a96aa83305f03bd57/2.m3u8
+
+#EXTINF:-1 group-title="Yaşam & Yabancı" tvg-logo="https://resmim.net/cdn/2026/12/05/H5RNT7.png",154. MyZen TV
 https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
 
-#EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/07/Ee3d4n.png",151. TV 100
+#EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/07/Ee3d4n.png",155. TV 100
 https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
 
-#EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/10/20/HNPvpi.png",152. KRT TV
+#EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/10/20/HNPvpi.png",156. KRT TV
 http://exchange.cdnrdn.com:9090/TR/krthd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
 
-#EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/10/20/HNnZ1G.png",153. Koza TV
+#EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/10/20/HNnZ1G.png",157. Koza TV
 https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/playlist.m3u8
 
-#EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/10/20/HNneFy.png",154. Halk TV
+#EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/10/20/HNneFy.png",158. Halk TV
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
 
-#EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/10/27/HwK4IL.png",155. CNBC-e
+#EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/10/27/HwK4IL.png",159. CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 
-#EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/07/Ee3R1C.png",156. Telenews
+#EXTINF:-1 group-title="Haber & Yaşam" tvg-logo="https://resmim.net/cdn/2026/08/07/Ee3R1C.png",160. Telenews
 https://telenews.cdn-yayin.tr/telenews/kaynak-fmp4.m3u8
 
 #EXTINF:-1 group-title="Çocuk" tvg-logo="https://resmim.net/cdn/2026/10/14/HWqMRM.png",170. Vizon Çocuk
